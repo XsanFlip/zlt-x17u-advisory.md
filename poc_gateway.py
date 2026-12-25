@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# by XsanLahci thx to Aurel666
 # -*- coding: utf-8 -*-
 """poc_gateway.py - PoC otomasi temuan VAPT gateway ZLT X17U (WebUI aera).
 
